@@ -16,16 +16,16 @@
     "type": "git",
     "url": "https://github.com/derAlff/ioBroker.signal-cmb"
   },
-  "engines":{
+  "engines": {
     "node": ">=14.0.0"
-  }, 
+  },
   "dependencies": {
     "@iobroker/adapter-core": "^2.5.1",
     "request": "^2.88.2"
   },
   "devDependencies": {
     "@alcalzone/release-script": "^2.2.2",
-    "@iobroker/testing": "^2.5.2",
+    "@iobroker/testing": "^6.3.4",
     "@types/chai": "^4.3.0",
     "@types/chai-as-promised": "^7.1.4",
     "@types/gulp": "^4.0.9",
